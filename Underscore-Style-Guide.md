@@ -12,6 +12,7 @@ Body text here.
 &lt;/div&gt;
 </pre>
 
+
 ## Exercises
 
 All exercises should be under a heading (usually a level three heading) that is simply "Exercises". Each exercise should have a level four heading giving it a unique name. All these headings should be numbered (which is the default). Example:
@@ -22,4 +23,14 @@ All exercises should be under a heading (usually a level three heading) that is 
 #### Drop!
 
 And give me fifty!
+</pre>
+
+If an exercise consists of logical subexercises, give them the sub exercises titles using *bold* text like so:
+
+<pre>
+#### Heading {-}
+
+*Subtitle*
+
+Exercise here
 </pre>
