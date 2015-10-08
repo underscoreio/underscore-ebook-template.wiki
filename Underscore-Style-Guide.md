@@ -11,3 +11,15 @@ For a callout, surround the text surrounded by a `div` with `class="callout call
 Body text here.
 &lt;/div&gt;
 </pre>
+
+## Exercises
+
+All exercises should be under a heading (usually a level three heading) that is simply "Exercises". Each exercise should have a level four heading giving it a unique name. All these headings should be numbered (which is the default). Example:
+
+<pre>
+### Exercises
+
+#### Drop!
+
+And give me fifty!
+</pre>
