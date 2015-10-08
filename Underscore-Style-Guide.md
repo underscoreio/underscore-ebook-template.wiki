@@ -25,7 +25,7 @@ All exercises should be under a heading (usually a level three heading) that is 
 And give me fifty!
 </pre>
 
-If an exercise consists of logical subexercises, give them the sub exercises titles using *bold* text like so:
+If an exercise consists of logical subexercises, give them the sub exercises titles using *emphasised* text like so:
 
 <pre>
 #### Heading {-}
