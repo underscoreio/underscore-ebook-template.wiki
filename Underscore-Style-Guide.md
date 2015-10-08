@@ -28,7 +28,7 @@ And give me fifty!
 If an exercise consists of logical subexercises, give them the sub exercises titles using *emphasised* text like so:
 
 <pre>
-#### Heading {-}
+#### Main Exercise Title
 
 *Subtitle*
 
